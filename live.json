@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-05T18:11:43.252Z",
+  "sources": {
+    "obs": {
+      "ok": true,
+      "fetchedAt": "2026-12-05T18:11:43.252Z"
+    },
+    "forecast": {
+      "ok": true,
+      "fetchedAt": "2026-12-05T18:11:43.252Z"
+    },
+    "bomWarnings": {
+      "ok": true,
+      "fetchedAt": "2026-12-05T18:11:43.252Z"
+    },
+    "emergencyWA": {
+      "ok": true,
+      "fetchedAt": "2026-12-05T18:11:43.252Z"
+    }
+  },
+  "obs": {
+    "station": "JANDAKOT AERO",
+    "localTime": "20261206020000",
+    "temp": 14.9,
+    "feels": 16,
+    "humidity": 92,
+    "windDir": "CALM",
+    "windKmh": 0,
+    "gustKmh": 0,
+    "rainSince9am": 0,
+    "pressureHpa": 1014.5
+  },
+  "forecast": {
+    "area": "Perth",
+    "periods": [
+      {
+        "start": "2026-12-06T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": ""
+      },
+      {
+        "start": "2026-12-07T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2026-12-08T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2026-12-09T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      }
+    ]
+  },
+  "bomWarnings": [],
+  "emergencyWA": {
+    "local": [],
+    "nearby": [
+      {
+        "id": "6b126aa309ca41ff854cd042",
+        "sent": "2026-12-05T21:55:08.347+08:00",
+        "headline": "Bushfire Advice THREAT IS REDUCED - ANKETELL",
+        "event": "Bushfire",
+        "alertLevel": "Bushfire Advice",
+        "severity": "Minor",
+        "urgency": "Future",
+        "description": "A Bushfire Advice is in place for people in the area bounded by Kwinana Freeway, Anketell Road, Battersby Road and Thomas Road in ANKETELL in the CITY OF KWINANA.",
+        "region": "METRO SOUTH COASTAL",
+        "agency": "Department of Fire and Emergency Services (DFES)",
+        "distanceKm": 18,
+        "url": "https://emergency.wa.gov.au/warnings/6b126aa309ca41ff854cd042"
+      },
+      {
+        "id": "6b1267eb8eda86358864981b",
+        "sent": "2026-12-05T21:55:08.347+08:00",
+        "headline": "Bushfire Advice STAY INFORMED - THE SPECTACLES",
+        "event": "Bushfire",
+        "alertLevel": "Bushfire Advice",
+        "severity": "Minor",
+        "urgency": "Future",
+        "description": "A Bushfire Advice is in place for people in the area bounded by Kwinana Freeway, Thomas Road and McLaughlan Road in THE SPECTACLES in the CITY OF KWINANA.",
+        "region": "METRO SOUTH COASTAL",
+        "agency": "Department of Fire and Emergency Services (DFES)",
+        "distanceKm": 19,
+        "url": "https://emergency.wa.gov.au/warnings/6b1267eb8eda86358864981b"
+      },
+      {
+        "id": "6b141526a5146194fd190f16",
+        "sent": "2026-12-05T22:02:25.258+08:00",
+        "headline": "Bushfire Advice THREAT IS REDUCED - THE SPECTACLES",
+        "event": "Bushfire",
+        "alertLevel": "Bushfire Advice",
+        "severity": "Minor",
+        "urgency": "Future",
+        "description": "A Bushfire Advice is in place for people in the area bounded by Anketell Road, Spectacles Drive, Kwinana Freeway and McLaughlan Road in THE SPECTACLES in the CITY OF KWINANA.",
+        "region": "METRO SOUTH COASTAL",
+        "agency": "Department of Fire and Emergency Services (DFES)",
+        "distanceKm": 20,
+        "url": "https://emergency.wa.gov.au/warnings/6b141526a5146194fd190f16"
+      }
+    ],
+    "totalStatewide": 20
+  }
+}
