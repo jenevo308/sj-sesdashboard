@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-12-19T15:37:18.604Z",
+  "sources": {
+    "obs": {
+      "ok": true,
+      "fetchedAt": "2026-12-19T15:37:18.604Z"
+    },
+    "forecast": {
+      "ok": true,
+      "fetchedAt": "2026-12-19T15:37:18.604Z"
+    },
+    "bomWarnings": {
+      "ok": true,
+      "fetchedAt": "2026-12-19T15:37:18.604Z"
+    },
+    "emergencyWA": {
+      "ok": true,
+      "fetchedAt": "2026-12-19T15:37:18.604Z"
+    }
+  },
+  "obs": {
+    "station": "JANDAKOT AERO",
+    "localTime": "20261219233000",
+    "temp": 24.7,
+    "feels": 28.1,
+    "humidity": 72,
+    "windDir": "CALM",
+    "windKmh": 0,
+    "gustKmh": 0,
+    "rainSince9am": 0,
+    "pressureHpa": 1012
+  },
+  "forecast": {
+    "area": "Perth",
+    "periods": [
+      {
+        "start": "2026-12-19T19:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2026-12-20T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": ""
+      },
+      {
+        "start": "2026-12-21T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2026-12-22T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      }
+    ]
+  },
+  "bomWarnings": [],
+  "emergencyWA": {
+    "local": [],
+    "nearby": [],
+    "totalStatewide": 16
+  }
+}
