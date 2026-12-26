@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-26T14:17:37.919Z",
+  "sources": {
+    "obs": {
+      "ok": true,
+      "fetchedAt": "2026-12-26T14:17:37.919Z"
+    },
+    "forecast": {
+      "ok": true,
+      "fetchedAt": "2026-12-26T14:17:37.919Z"
+    },
+    "bomWarnings": {
+      "ok": true,
+      "fetchedAt": "2026-12-26T14:17:37.919Z"
+    },
+    "emergencyWA": {
+      "ok": true,
+      "fetchedAt": "2026-12-26T14:17:37.919Z"
+    }
+  },
+  "obs": {
+    "station": "JANDAKOT AERO",
+    "localTime": "20261226221000",
+    "temp": 20.3,
+    "feels": 17.3,
+    "humidity": 59,
+    "windDir": "S",
+    "windKmh": 19,
+    "gustKmh": 24,
+    "rainSince9am": 0,
+    "pressureHpa": 1016
+  },
+  "forecast": {
+    "area": "Perth Coast: Two Rocks to Dawesville",
+    "periods": []
+  },
+  "bomWarnings": [],
+  "emergencyWA": {
+    "local": [],
+    "nearby": [],
+    "totalStatewide": 23
+  }
+}
