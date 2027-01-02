@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2027-01-02T16:40:03.159Z",
+  "sources": {
+    "obs": {
+      "ok": true,
+      "fetchedAt": "2027-01-02T16:40:03.159Z"
+    },
+    "forecast": {
+      "ok": true,
+      "fetchedAt": "2027-01-02T16:40:03.159Z"
+    },
+    "bomWarnings": {
+      "ok": true,
+      "fetchedAt": "2027-01-02T16:40:03.159Z"
+    },
+    "emergencyWA": {
+      "ok": true,
+      "fetchedAt": "2027-01-02T16:40:03.159Z"
+    }
+  },
+  "obs": {
+    "station": "JANDAKOT AERO",
+    "localTime": "20270103003000",
+    "temp": 22.4,
+    "feels": 22.1,
+    "humidity": 84,
+    "windDir": "N",
+    "windKmh": 20,
+    "gustKmh": 28,
+    "rainSince9am": 0,
+    "pressureHpa": 1013.2
+  },
+  "forecast": {
+    "area": "Perth",
+    "periods": [
+      {
+        "start": "2027-01-02T19:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2027-01-03T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": ""
+      },
+      {
+        "start": "2027-01-04T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      },
+      {
+        "start": "2027-01-05T00:00:00+08:00",
+        "min": null,
+        "max": null,
+        "rainChance": null,
+        "rainRange": null,
+        "precis": null,
+        "fireDanger": null
+      }
+    ]
+  },
+  "bomWarnings": [],
+  "emergencyWA": {
+    "local": [],
+    "nearby": [
+      {
+        "id": "6b386091a5dd141ebd5b6592",
+        "sent": "2027-01-02T22:38:21+08:00",
+        "headline": "Bushfire Advice AVOID THE AREA - BECKENHAM AND KENWICK",
+        "event": "Bushfire",
+        "alertLevel": "Bushfire Advice",
+        "severity": "Minor",
+        "urgency": "Future",
+        "description": "A Bushfire Advice is in place for people in the area bounded by Railway Parade, Dulwich Street, Grove Road, Brook Road, Bickley Road and Wanaping Road, including Roe Highway in BECKENHAM and KENWICK in CITY OF GOSNELLS.",
+        "region": "METRO SOUTH EAST",
+        "agency": "Department of Fire and Emergency Services (DFES)",
+        "distanceKm": 35,
+        "url": "https://emergency.wa.gov.au/warnings/6b386091a5dd141ebd5b6592"
+      }
+    ],
+    "totalStatewide": 18
+  }
+}
